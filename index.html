@@ -1,0 +1,10 @@
+<!doctype html><html lang="ru"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Запись в мастерскую</title><style>
+*{box-sizing:border-box}body{font:1.05rem/1.55 system-ui,sans-serif;background:#edf3f0;color:#1c332d;padding:clamp(1rem,5vw,4rem)}main{background:#fff;border-top:5px solid #21644e;max-width:42rem;padding:clamp(1rem,4vw,3rem);margin:auto}h1{line-height:1.15}input,select,button{font:inherit;padding:.55rem;max-width:100%}button{cursor:pointer;color:white;background:#225842;border:0;border-radius:.25rem}button.secondary{background:white;border:1px solid #225842;color:#225842}label{display:block;margin:.75rem 0 .2rem}nav{display:flex;gap:.75rem;margin:1.25rem 0}strong{color:#85371b}:focus-visible{outline:3px solid #925900;outline-offset:3px}[hidden]{display:none}
+</style><main><h1>Запись в учебную мастерскую</h1><p>Демонстрация: укажите псевдоним. Данные не отправляются и исчезнут при обновлении.</p><form novalidate>
+<section><h2 tabindex="-1">1 из 3. Занятие</h2><label for="topic">Выберите тему</label><select id="topic" required><option value="">Не выбрано</option><option>Основы рисунка</option><option>Бумажная архитектура</option></select></section>
+<section hidden><h2 tabindex="-1">2 из 3. Участник</h2><label for="alias">Псевдоним (2–40 символов)</label><input id="alias" maxlength="40" required autocomplete="off"></section>
+<section hidden><h2 tabindex="-1">3 из 3. Проверка</h2><p id="review"></p></section>
+<strong id="error" role="alert"></strong><nav aria-label="Шаги формы"><button class="secondary" id="prev" type="button" hidden>Назад</button><button id="next" type="submit">Далее</button></nav></form>
+<section id="done" hidden><h2 tabindex="-1">Готово</h2><p id="receipt"></p><button type="button" id="again">Заполнить снова</button></section>
+<noscript>Для интерактивной формы нужен JavaScript.</noscript></main><script src="form.js"></script></html>
