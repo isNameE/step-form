@@ -1,19 +1,19 @@
-# step-form
+# Пошаговая форма
 
-Accessible multi-step form with field validation.
+Форма из нескольких шагов. Поля проверяются перед переходом к следующему шагу; интерфейс поддерживает навигацию с клавиатуры.
 
-## Run
+## Запуск
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Verify
+Откройте http://127.0.0.1:8000. Тесты проверяют логику формы, но не заменяют аудит доступности в браузере.
+
+## Проверка
 
 ```sh
 node --test form.test.cjs
 ```
 
-Open http://127.0.0.1:8000. Steps validate fields before advancing. The Node checks do not replace a browser accessibility audit.
-
-AI assistance was used in preparing this repository.
+При подготовке проекта использовался ИИ.
